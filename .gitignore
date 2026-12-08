@@ -48,3 +48,6 @@ qd3set_methods.py
 # OS
 .DS_Store
 Thumbs.db
+
+# NMR simulator demo output
+nmr_output/
