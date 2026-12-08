@@ -70,6 +70,21 @@ see the paper, Sec. III and Appendix A.
 
 ---
 
+## NMR quantum computer simulator
+
+`enaqt.nmr` simulates a small NMR quantum computer (1 to 5 nuclear-spin
+qubits, J coupling, RF pulses, T1/T2 noise, spectra as readout) and runs
+Deutsch-Jozsa and Grover at the pulse level. Its `sweep` demo applies the same
+dephasing to ENAQT transport and to Grover: transport peaks near the mismatch
+rule, computing only gets worse. See [NMR_SIMULATOR.md](NMR_SIMULATOR.md),
+including Windows setup steps.
+
+```bash
+python -m enaqt.nmr all
+```
+
+---
+
 ## Quick start
 
 ```bash

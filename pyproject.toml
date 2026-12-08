@@ -43,6 +43,7 @@ dev = [
 
 [project.scripts]
 enaqt = "enaqt.cli:main"
+enaqt-nmr = "enaqt.nmr.cli:main"
 
 [project.urls]
 Homepage = "https://github.com/enaqt/enaqt"
