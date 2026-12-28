@@ -2,7 +2,7 @@
 
 Code and data for the paper *Environment-Assisted Quantum Transport in Open
 Quantum Chains: Optimal Dephasing, Disorder Statistics, and the Limits of the
-Enhancement Ratio* (manuscript v6, `main.tex`).
+Enhancement Ratio* (manuscript v7, `main.tex`).
 
 ---
 
@@ -59,7 +59,8 @@ see the paper, Sec. III and Appendix A.
 
 | Path | What it does |
 |------|-------------|
-| `main.tex` | Manuscript v6 (inline bibliography, no bibtex needed) |
+| `main.tex` | Manuscript v7 (inline bibliography, no bibtex needed) |
+| `submission/` | `ENAQT_v7_manuscript.pdf` and the v7 `abstract.txt`; `README-UPLOAD.txt` and `enaqt_v6_arxiv_source.tar.gz` are still the October v6 upload kit |
 | `figures/` | The four main-text figures |
 | `scripts/paper_numbers.py` | Recomputes the paper's numbers (about 80 s on one core) -> `paper_numbers.json` |
 | `scripts/make_paper_figures.py` | Draws `figures/` from `paper_numbers.json` |
